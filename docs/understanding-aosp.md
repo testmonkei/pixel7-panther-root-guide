@@ -35,6 +35,18 @@ AOSP is also a valuable starting point for finding **SELinux (SEPolicy) source f
 
 **Important:** AOSP does not itself contain every complete factory firmware package, proprietary driver, or vendor-specific SELinux rule. Use the exact **Pixel model/codename and build** when selecting factory or OTA images. Source code, individual partition images, and complete flashable firmware packages are different things. Never substitute one for another without verified device-specific instructions.
 
+## Build your own Android operating system
+
+AOSP isn't just documentation or a place to find firmware: **it's the open-source foundation for building and customizing Android itself.** You can study the platform, change its source code, compile your own Android OS image, bring up Android on supported hardware, and develop a custom ROM or even a new Android-powered device project.
+
+Google provides instructions for [building Android](https://source.android.com/docs/setup/build/building), [adding a new device target](https://source.android.com/docs/setup/create/new-device), and [building Android kernels](https://source.android.com/docs/setup/build/building-kernels). The [AOSP source browser](https://cs.android.com/) is a good place for beginners to explore code before downloading the massive source tree.
+
+### What is and isn't available
+
+AOSP includes extensive open-source Android platform components and project repositories, **but not all source code for every Android device**. A fully working phone often also needs hardware-specific device trees, kernel support, vendor components, proprietary binaries and drivers, plus device-specific testing. Manufacturer builds may include closed-source components. AOSP gives you the foundation to *create your own operating system for suitable hardware*; it does not mean you can flash one generic build on every phone.
+
+For beginners, learn the architecture first, then check **your exact device and compatible sources** before attempting a build or flash.
+
 ## Storage and download requirements
 
 > [!IMPORTANT]
