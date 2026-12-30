@@ -14,6 +14,16 @@ Start here:
 - [Android security](https://source.android.com/docs/security)
 - [Bootloader and flashing fundamentals](https://source.android.com/docs/setup/test/running)
 
+## Storage and download requirements
+
+> [!IMPORTANT]
+> **A full AOSP source checkout is very large. Check your available storage before downloading.** AOSP is a collection of many repositories, not one small file. The downloaded source can occupy **hundreds of gigabytes**, and compiling Android requires **substantially more free space** for build outputs and temporary files. Requirements vary by Android version, branch, and build configuration.
+
+- Check the **current official AOSP build-environment storage requirements** for the branch you're using before starting.
+- Make sure the drive has enough space for the **source checkout, build output, and additional working room**, not just the initial download.
+- Use a suitable computer and reliable internet connection; do not assume a phone or small SD card has enough space.
+- If you only want to **read Android source code or documentation**, use [cs.android.com](https://cs.android.com/) and [source.android.com](https://source.android.com/) online. **You do not need to download the full AOSP tree just to learn the fundamentals.**
+
 ## What to study before modifying a phone
 
 1. **Boot flow:** how the device progresses from bootloader through kernel to Android userspace.
