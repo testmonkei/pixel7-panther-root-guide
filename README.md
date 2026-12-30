@@ -24,6 +24,8 @@ Start at [source.android.com](https://source.android.com/) and read the [AOSP fu
 
 **Verifying a build:** AOSP source and build documentation are valuable references for understanding Android build components and security policy. To verify a *specific Pixel firmware image*, also confirm the device codename, build fingerprint, official release, package provenance/checksum, and bootloader/partition compatibility. See [AOSP-based build research and verification](docs/understanding-aosp.md#using-aosp-to-verify-a-build).
 
+**Official Pixel build verification:** Beyond the AOSP source tree, Google's Android developer resources provide [factory images](https://developers.google.com/android/images), [OTA packages](https://developers.google.com/android/ota), and [Pixel Binary Transparency](https://developers.google.com/android/binary_transparency/pixel_overview) for verifying supported factory-image build fingerprints and VBMeta digests. See [the build-verification resources](docs/understanding-aosp.md#pixel-build-verification-through-googles-android-resources).
+
 ## Before modifying your phone
 
 - Confirm your exact **model, codename, region/carrier restrictions, Android build, partition layout and bootloader state**. Pixel 7 (`panther`), Pixel 7 Pro (`cheetah`), and Pixel 7a (`lynx`) are **not** interchangeable.
