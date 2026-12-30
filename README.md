@@ -3,6 +3,16 @@
 > [!CAUTION]
 > **RESEARCH YOUR EXACT DEVICE BEFORE FLASHING ANYTHING.** This documents my own Google Pixel 7 (`panther`) project, **not** a universal Android rooting recipe. Never flash a file simply because it worked for somebody else.
 
+## Why AOSP matters
+
+**AOSP (Android Open Source Project) is one of the best starting points for understanding the fundamentals of an Android device.** Before modifying a bootloader, kernel, partition, or operating system, learn how Android is built and how its components work together.
+
+AOSP provides the Android platform's open-source code, architecture explanations, build and flashing documentation, security model, SELinux guidance, and references useful for diagnosing boot problems. It is a central place to research Android internals and find official platform documentation and source files.
+
+**Important distinction:** AOSP does **not** contain every file for every Android phone. Device-specific proprietary drivers, vendor blobs, firmware, and some manufacturer implementations must come from the appropriate verified device or vendor sources. Never assume an AOSP image or instructions are automatically compatible with your device.
+
+Start at [source.android.com](https://source.android.com/) and read the [AOSP fundamentals and resources](docs/understanding-aosp.md) before following a rooting procedure.
+
 ## Before modifying your phone
 
 - Confirm your exact **model, codename, region/carrier restrictions, Android build, partition layout and bootloader state**. Pixel 7 (`panther`), Pixel 7 Pro (`cheetah`), and Pixel 7a (`lynx`) are **not** interchangeable.
@@ -34,12 +44,13 @@ These are **historical filenames**, not an assertion they remain current or comp
 
 ## Guides
 
-1. [Identify your device and research firmware](docs/device-and-firmware.md)
-2. [Backups and boot-loop recovery planning](docs/backups-and-bootloops.md)
-3. [Bootloader unlock process](docs/bootloader-unlock.md)
-4. [LineageOS / KernelSU research notes](docs/lineageos-kernelsu.md)
-5. [SHA-256 checksum verification](docs/hash-verification.md)
-6. [Optional NetHunter notes](docs/nethunter.md)
+1. [Understand AOSP and Android fundamentals](docs/understanding-aosp.md)
+2. [Identify your device and research firmware](docs/device-and-firmware.md)
+3. [Backups and boot-loop recovery planning](docs/backups-and-bootloops.md)
+4. [Bootloader unlock process](docs/bootloader-unlock.md)
+5. [LineageOS / KernelSU research notes](docs/lineageos-kernelsu.md)
+6. [SHA-256 checksum verification](docs/hash-verification.md)
+7. [Optional NetHunter notes](docs/nethunter.md)
 
 ## Inventory script
 
