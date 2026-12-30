@@ -1,0 +1,18 @@
+# Never accidentally commit personal dumps, firmware, device inventories, credentials
+*.img
+*.bin
+*.zip
+*.apk
+*.tar
+*.tar.gz
+*.tar.xz
+*.key
+*.pem
+*.env
+pixel7_inventory_*/
+pixel7_backup_*/
+device_info.txt
+user_packages.txt
+provisioning_status.txt
+partition_map.txt
+SHA256SUMS.txt
