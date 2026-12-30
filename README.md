@@ -11,6 +11,9 @@ AOSP provides the Android platform's open-source code, architecture explanations
 
 **Important distinction:** AOSP does **not** contain every file for every Android phone. Device-specific proprietary drivers, vendor blobs, firmware, and some manufacturer implementations must come from the appropriate verified device or vendor sources. Never assume an AOSP image or instructions are automatically compatible with your device.
 
+> [!IMPORTANT]
+> **Storage warning:** Downloading the complete AOSP source tree can require hundreds of gigabytes, and building Android needs additional space. Check the current official requirements and your free disk space first. You can browse AOSP documentation and source online without downloading everything.
+
 Start at [source.android.com](https://source.android.com/) and read the [AOSP fundamentals and resources](docs/understanding-aosp.md) before following a rooting procedure.
 
 ## Before modifying your phone
