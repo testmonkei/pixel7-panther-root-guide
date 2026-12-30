@@ -71,6 +71,14 @@ adb shell getprop ro.build.version.security_patch
 
 AOSP is excellent for studying **the platform fundamentals and source-level build behavior**. For **the precise firmware running on a Pixel**, use its official build resources and factory-image/OTA release information as well. **A matching version label, codename, or hash alone is not sufficient proof of compatibility.**
 
+### Pixel build verification through Google's Android resources
+
+Google's Android/AOSP developer ecosystem contains more than source code: it also provides [Pixel factory image release listings](https://developers.google.com/android/images), [full OTA packages](https://developers.google.com/android/ota), [device driver binaries](https://developers.google.com/android/drivers), and [Pixel Binary Transparency](https://developers.google.com/android/binary_transparency/pixel_overview). These are excellent official starting points for researching a Pixel build.
+
+For supported Pixel factory images, **Pixel Binary Transparency** offers a particularly useful authenticity check: it records the **build fingerprint** and **VBMeta digest** in Google's transparency log. See the [verification procedure](https://developers.google.com/android/binary_transparency/pixel_verification) for how those values can be checked against the log.
+
+**Distinguish the resources:** the AOSP source tree is not itself a complete archive of every shipped firmware image or proprietary vendor component. Google makes additional official Pixel images and build-verification information available on its related Android developer sites. A matching transparency-log entry provides evidence about an official Pixel factory image; it does **not** guarantee an image is safe for a different model, build, partition, custom ROM, or rooting procedure.
+
 ## Storage and download requirements
 
 > [!IMPORTANT]
