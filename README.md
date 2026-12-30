@@ -20,6 +20,8 @@ Start at [source.android.com](https://source.android.com/) and read the [AOSP fu
 
 **SELinux and firmware research:** AOSP contains important Android SELinux policy sources and security documentation. Google's official [Pixel factory images](https://developers.google.com/android/images) and [full OTA packages](https://developers.google.com/android/ota) are key firmware references. See [where to find SELinux and Pixel firmware resources](docs/understanding-aosp.md#finding-selinux-policy-and-pixel-firmware-resources). Always verify the exact Pixel model and build; not all proprietary firmware files are in AOSP.
 
+**AOSP is also a development platform:** you can modify Android source code and build your own Android OS for supported hardware, not just download rooting tools. Google's [build instructions](https://source.android.com/docs/setup/build/building) and [new-device guidance](https://source.android.com/docs/setup/create/new-device) are great learning resources. However, proprietary vendor files and device-specific support are **not available for every Android device**; see [building your own Android OS](docs/understanding-aosp.md#build-your-own-android-operating-system).
+
 ## Before modifying your phone
 
 - Confirm your exact **model, codename, region/carrier restrictions, Android build, partition layout and bootloader state**. Pixel 7 (`panther`), Pixel 7 Pro (`cheetah`), and Pixel 7a (`lynx`) are **not** interchangeable.
