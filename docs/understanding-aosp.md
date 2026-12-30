@@ -14,6 +14,17 @@ Start here:
 - [Android security](https://source.android.com/docs/security)
 - [Bootloader and flashing fundamentals](https://source.android.com/docs/setup/test/running)
 
+## Google and Android resources for Pixel beginners
+
+Google's official Android and Pixel developer resources are **excellent starting points for beginners**. They bring together AOSP documentation and source code, Pixel factory images, device-specific development resources, and explanations of Android internals. You can learn the foundations before attempting a root or custom-ROM installation.
+
+- [AOSP documentation](https://source.android.com/) — understand how Android works.
+- [Android source browser](https://cs.android.com/) — explore code online without downloading the complete source tree.
+- [Google Pixel factory images](https://developers.google.com/android/images) — find official Pixel recovery images and important flashing warnings.
+- [Android Developers](https://developer.android.com/) — learn platform concepts and development tools.
+
+**Beginner tip:** Start by researching your exact Pixel model and codename. These official resources cover a lot, but **not every third-party Pixel project or every proprietary device file**. Check the correct instructions and compatibility for each build, root method, and recovery image.
+
 ## Storage and download requirements
 
 > [!IMPORTANT]
