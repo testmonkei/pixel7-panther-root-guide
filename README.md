@@ -22,6 +22,8 @@ Start at [source.android.com](https://source.android.com/) and read the [AOSP fu
 
 **AOSP is also a development platform:** you can modify Android source code and build your own Android OS for supported hardware, not just download rooting tools. Google's [build instructions](https://source.android.com/docs/setup/build/building) and [new-device guidance](https://source.android.com/docs/setup/create/new-device) are great learning resources. However, proprietary vendor files and device-specific support are **not available for every Android device**; see [building your own Android OS](docs/understanding-aosp.md#build-your-own-android-operating-system).
 
+**Verifying a build:** AOSP source and build documentation are valuable references for understanding Android build components and security policy. To verify a *specific Pixel firmware image*, also confirm the device codename, build fingerprint, official release, package provenance/checksum, and bootloader/partition compatibility. See [AOSP-based build research and verification](docs/understanding-aosp.md#using-aosp-to-verify-a-build).
+
 ## Before modifying your phone
 
 - Confirm your exact **model, codename, region/carrier restrictions, Android build, partition layout and bootloader state**. Pixel 7 (`panther`), Pixel 7 Pro (`cheetah`), and Pixel 7a (`lynx`) are **not** interchangeable.
