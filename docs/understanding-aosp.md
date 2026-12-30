@@ -25,6 +25,16 @@ Google's official Android and Pixel developer resources are **excellent starting
 
 **Beginner tip:** Start by researching your exact Pixel model and codename. These official resources cover a lot, but **not every third-party Pixel project or every proprietary device file**. Check the correct instructions and compatibility for each build, root method, and recovery image.
 
+## Finding SELinux policy and Pixel firmware resources
+
+AOSP is also a valuable starting point for finding **SELinux (SEPolicy) source files**, Android security documentation, and references that help you understand Pixel firmware.
+
+- **SELinux:** Study the platform policy in [`system/sepolicy`](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/) and the [AOSP SELinux guides](https://source.android.com/docs/security/features/selinux). Device-specific policy may be maintained in the device/vendor source trees and included in shipped partition images.
+- **Pixel firmware:** Google provides official [Pixel factory images](https://developers.google.com/android/images) and [full OTA packages](https://developers.google.com/android/ota), which are useful for firmware identification and recovery planning.
+- **Device binaries:** AOSP [source download guidance](https://source.android.com/docs/setup/download) explains when additional device-specific proprietary binaries are needed.
+
+**Important:** AOSP does not itself contain every complete factory firmware package, proprietary driver, or vendor-specific SELinux rule. Use the exact **Pixel model/codename and build** when selecting factory or OTA images. Source code, individual partition images, and complete flashable firmware packages are different things. Never substitute one for another without verified device-specific instructions.
+
 ## Storage and download requirements
 
 > [!IMPORTANT]
