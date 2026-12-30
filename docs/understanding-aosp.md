@@ -47,6 +47,30 @@ AOSP includes extensive open-source Android platform components and project repo
 
 For beginners, learn the architecture first, then check **your exact device and compatible sources** before attempting a build or flash.
 
+## Using AOSP to verify a build
+
+AOSP is one of the most useful **reference sources for checking how an Android build is assembled**. Its source trees, release tags, build-system documentation, security policy, and version metadata help you understand what belongs in a build and compare a source-based build with its claimed Android version.
+
+However, **AOSP source alone cannot prove that a downloaded Pixel firmware ZIP is genuine, or that an image is safe to flash**. For a specific Pixel build, verify multiple things:
+
+1. **Device identity:** confirm the actual model and codename (`panther` for Pixel 7).
+2. **On-device identifiers:** record `ro.build.fingerprint`, `ro.build.id`, `ro.build.version.incremental`, and `ro.build.version.security_patch`, recognizing that custom ROMs may report different values.
+3. **Build source and release:** compare the official manufacturer's build/release information, or the exact custom-ROM release and device instructions, with the file being considered.
+4. **Integrity and provenance:** verify package signatures when supported, and compare SHA-256 with a trusted publisher checksum if one is available.
+5. **Flash compatibility:** verify bootloader requirements, partition target, kernel and ROM dependencies, and device-specific anti-rollback/update constraints.
+
+Read-only identifier examples from an authorized working phone:
+
+```sh
+adb shell getprop ro.product.device
+adb shell getprop ro.build.fingerprint
+adb shell getprop ro.build.id
+adb shell getprop ro.build.version.incremental
+adb shell getprop ro.build.version.security_patch
+```
+
+AOSP is excellent for studying **the platform fundamentals and source-level build behavior**. For **the precise firmware running on a Pixel**, use its official build resources and factory-image/OTA release information as well. **A matching version label, codename, or hash alone is not sufficient proof of compatibility.**
+
 ## Storage and download requirements
 
 > [!IMPORTANT]
