@@ -16,6 +16,8 @@ AOSP provides the Android platform's open-source code, architecture explanations
 
 Start at [source.android.com](https://source.android.com/) and read the [AOSP fundamentals and resources](docs/understanding-aosp.md) before following a rooting procedure.
 
+**New to Pixel development?** Google's [Android Open Source Project](https://source.android.com/), [Android source browser](https://cs.android.com/), and [official Pixel factory images](https://developers.google.com/android/images) are great starting points to learn the fundamentals and locate trustworthy Pixel resources. They don't include every third-party project or proprietary file; always confirm your **exact model and build**. See [the beginner resources](docs/understanding-aosp.md#google-and-android-resources-for-pixel-beginners).
+
 ## Before modifying your phone
 
 - Confirm your exact **model, codename, region/carrier restrictions, Android build, partition layout and bootloader state**. Pixel 7 (`panther`), Pixel 7 Pro (`cheetah`), and Pixel 7a (`lynx`) are **not** interchangeable.
